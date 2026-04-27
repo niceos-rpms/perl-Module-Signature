@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/Module-Signature"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "CC0-1.0"
+          }
+        }
+      ],
+      "name": "perl-Module-Signature",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Module-Signature"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.93-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "27495f6b0f61ce5190ddd9f4d0621f8021d713ce33874cc721393751526953c0"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "346bf48dc4bfef1f3e019246633f546cf0d11f29b1c5fef4be65babccd519b00"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Module-Signature@0.93-1",
+      "type": "library",
+      "version": "0.93-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "d0b128ec34152540f05187b8412808ed3661aa57e81c1cf959d06c35295b1f3a"
+        }
+      ],
+      "name": "Module-Signature-0.93.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://cpan.metacpan.org/modules/by-module/Module/Module-Signature-0.93.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "Module-Signature-0.93.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/Module-Signature"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "CC0-1.0"
+          }
+        }
+      ],
+      "name": "perl-Module-Signature",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Module-Signature"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.93-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "27495f6b0f61ce5190ddd9f4d0621f8021d713ce33874cc721393751526953c0"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "346bf48dc4bfef1f3e019246633f546cf0d11f29b1c5fef4be65babccd519b00"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Module-Signature@0.93-1",
+      "type": "library",
+      "version": "0.93-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

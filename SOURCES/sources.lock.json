@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "Module-Signature-0.93.tar.gz",
+      "gost12": "0ce69203f6a21e6f050fcb5b75694c996eb1caf3c1506e351ad8a760bf5f2e30",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "Module-Signature-0.93.tar.gz",
+      "remote_url": "https://cpan.metacpan.org/modules/by-module/Module/Module-Signature-0.93.tar.gz",
+      "sha256": "d0b128ec34152540f05187b8412808ed3661aa57e81c1cf959d06c35295b1f3a",
+      "size": 92260,
+      "token": "https://cpan.metacpan.org/modules/by-module/Module/Module-Signature-0.93.tar.gz",
+      "wanted": "Module-Signature-0.93.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-Module-Signature",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "0.93-1",
+    "name": "perl-Module-Signature",
+    "release": "1",
+    "version": "0.93"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-Module-Signature.spec",
+    "gost12": "b2f7497428f18ca50cc039f9041c02aa95a954929a4030182321eff1ae8e26ad",
+    "preprocessed_sha256": "7f1827d3af48d35a20515edf18738234a8691e4d45d01a3aa2704e23a30a519e",
+    "sha256": "27495f6b0f61ce5190ddd9f4d0621f8021d713ce33874cc721393751526953c0"
+  }
+}

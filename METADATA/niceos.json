@@ -1,0 +1,108 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-module-signature:perl-module-signature:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "gnupg2",
+      "make",
+      "perl",
+      "perl(ExtUtils::MakeMaker) >= 6.76",
+      "perl(IPC::Run)",
+      "perl(Test::More)"
+    ],
+    "Requires": [
+      "gnupg2",
+      "perl(Digest::SHA)",
+      "perl(File::Temp)",
+      "perl(IO::Socket::INET)",
+      "perl(Text::Diff)",
+      "perl(version)"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-Module-Signature@0.93-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "346bf48dc4bfef1f3e019246633f546cf0d11f29b1c5fef4be65babccd519b00",
+  "metadata_format": 2,
+  "package_dir": "perl-Module-Signature",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-Module-Signature.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "Module-Signature-0.93.tar.gz",
+        "gost12": "0ce69203f6a21e6f050fcb5b75694c996eb1caf3c1506e351ad8a760bf5f2e30",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "Module-Signature-0.93.tar.gz",
+        "remote_url": "https://cpan.metacpan.org/modules/by-module/Module/Module-Signature-0.93.tar.gz",
+        "sha256": "d0b128ec34152540f05187b8412808ed3661aa57e81c1cf959d06c35295b1f3a",
+        "size": 92260,
+        "token": "https://cpan.metacpan.org/modules/by-module/Module/Module-Signature-0.93.tar.gz",
+        "wanted": "Module-Signature-0.93.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "0.93-1",
+    "gost12": "b2f7497428f18ca50cc039f9041c02aa95a954929a4030182321eff1ae8e26ad",
+    "license": "CC0-1.0",
+    "name_tag": "perl-Module-Signature",
+    "preprocessed_sha256": "7f1827d3af48d35a20515edf18738234a8691e4d45d01a3aa2704e23a30a519e",
+    "release": "1",
+    "sha256": "27495f6b0f61ce5190ddd9f4d0621f8021d713ce33874cc721393751526953c0",
+    "summary": "CPAN signature management utilities",
+    "url": "https://metacpan.org/release/Module-Signature",
+    "version": "0.93"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "cpan.metacpan.org",
+      "metacpan.org"
+    ]
+  }
+}
